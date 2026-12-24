@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="motionArc" x1="18" y1="96" x2="110" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+  </defs>
+  <!-- Background motion grid guides -->
+  <path d="M22 96H106M22 96V28" stroke="#64748B" stroke-width="2" stroke-opacity="0.45" stroke-linecap="round"/>
+  <!-- Bezier handle tangents -->
+  <path d="M24 92L54 88M104 34L72 34" stroke="#94A3B8" stroke-width="2" stroke-dasharray="4 4" stroke-linecap="round"/>
+  <circle cx="54" cy="88" r="4" fill="#1E293B" stroke="#38BDF8" stroke-width="2"/>
+  <circle cx="72" cy="34" r="4" fill="#1E293B" stroke="#F472B6" stroke-width="2"/>
+  <!-- Crisp cubic-bezier motion curve -->
+  <path d="M24 92C58 92 66 34 104 34" stroke="url(#motionArc)" stroke-width="6" stroke-linecap="round"/>
+  <!-- Diamond keyframe nodes -->
+  <rect x="18" y="86" width="12" height="12" rx="2" transform="rotate(45 24 92)" fill="#38BDF8" stroke="#0F172A" stroke-width="2"/>
+  <rect x="58" y="57" width="12" height="12" rx="2" transform="rotate(45 64 63)" fill="#A78BFA" stroke="#0F172A" stroke-width="2"/>
+  <rect x="98" y="28" width="12" height="12" rx="2" transform="rotate(45 104 34)" fill="#F472B6" stroke="#0F172A" stroke-width="2"/>
+</svg>

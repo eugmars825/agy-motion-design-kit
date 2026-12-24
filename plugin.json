@@ -1,0 +1,15 @@
+{
+  "name": "motion-design-kit",
+  "displayName": "Motion Design Kit (15 Open-Source Engines)",
+  "version": "1.0.0",
+  "description": "15 open-source motion design repos (@alexpursue) routed into 5 focused slash commands: /md-motion-router, /md-web-motion, /md-canvas-vector, /md-code-video, and /md-3d-blender.",
+  "logo": "assets/logo.svg",
+  "author": "Curated from @alexpursue",
+  "homepage": "https://github.com/eugmars825/agy-motion-design-kit",
+  "repository": "https://github.com/eugmars825/agy-motion-design-kit",
+  "suggestedPrompts": [
+    "/md-motion-router pick the best open-source motion engine for my interactive product launch",
+    "/md-web-motion add spring layoutId transitions and Anime.js SVG draw-in to my hero",
+    "/md-code-video build a programmatic animated explainer scene with Motion Canvas or Remotion"
+  ]
+}
