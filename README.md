@@ -1,10 +1,29 @@
-# Motion Design Kit (15 Open-Source Engines)
+<p align="center">
+  <img src="assets/icon.png" alt="Motion Design Kit Icon" width="96" height="96" />
+</p>
 
-[![Version](https://img.shields.io/badge/version-v1.0.0-blue?style=flat)](https://github.com/eugmars825/agy-motion-design-kit/releases/tag/v1.0.0)
-[![Antigravity Plugin](https://img.shields.io/badge/Antigravity-plugin-1f2937?style=flat)](https://github.com/eugmars825/agy-motion-design-kit)
-[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red?style=flat)](LICENSE)
+<h1 align="center">Motion Design Kit</h1>
 
-Organizes **15 open-source motion design engines** into 5 focused slash commands covering React/web UI springs, Canvas/vector/3D HTML, GIF export, programmatic code-to-video, and Blender 3D choreography.
+<p align="center">
+  <strong>15 open-source motion design engines routed into 5 focused <code>/md-*</code> slash commands — from React springs and Canvas editors to code-to-video and Blender 3D.</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/eugmars825/agy-motion-design-kit/releases/tag/v1.0.0"><strong>Download Release (v1.0.0)</strong></a>
+  ·
+  <a href="#commands--contents"><strong>Commands</strong></a>
+  ·
+  <a href="#installation"><strong>Install Guide</strong></a>
+  ·
+  <a href="LICENSE"><strong>MITNC-1.0</strong></a>
+</p>
+
+<p align="center">
+  <img src="assets/preview.png" alt="Motion Design Kit showcase featuring the /md-motion-router bezier curve card and 4 category cards covering 15 open-source motion engines" width="880" /><br />
+  <em>Unified motion-engine router: maps web UI springs, Canvas/vector/3D HTML, programmatic video, and Blender 3D choreography across 15 open-source repos.</em>
+</p>
+
+---
 
 ## Sources & Attribution
 
